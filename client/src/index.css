@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Leaflet and Marker Cluster CSS */
+@import '~leaflet/dist/leaflet.css';
+@import '~react-leaflet-markercluster/dist/styles.min.css'; /* Add this line */
+
+/* Optional: Add custom global styles or fallback fonts */
+body {
+  font-family: 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: theme('colors.background.DEFAULT'); /* Use Tailwind config color */
+  color: theme('colors.text.DEFAULT'); /* Use Tailwind config color */
+}
+
+/* Ensure full height for layout */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
